@@ -1,0 +1,18 @@
+{
+  "name": "s3transfer",
+  "version": "1.0.0",
+  "title": "مكتبة s3transfer للغة APL",
+  "description": "نقل الملفات إلى S3. كلمات عربية للغة APL تلف حزمة s3transfer.",
+  "entry": "s3transfer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "s3transfer"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "s3transfer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-s3transfer"
+}
