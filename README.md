@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة s3transfer للغة APL
 
 نقل الملفات إلى S3. كلمات عربية للغة APL تلف حزمة Python الحقيقية `s3transfer`.
